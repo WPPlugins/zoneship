@@ -1,0 +1,841 @@
+# Copyright (C) 2026 Zoneship.io
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ZoneShip 2.5.0\n"
+"Report-Msgid-Bugs-To: https://zoneship.io\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-18 00:00+0000\n"
+"X-Generator: zoneship make_i18n.py\n"
+"X-Domain: zoneship\n"
+
+#: admin/views/settings-pickup.php
+msgid "Free version: pickup locations are listed on checkout without an interactive map. Upgrade to ZoneShip Premium for a map + directions on checkout."
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Name"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Address"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+#: includes/class-zoneship-checkout.php
+msgid "Hours"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Status"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "No pickup locations yet."
+msgstr ""
+
+#: admin/views/settings-pickup.php
+#: includes/class-zoneship-shipping-method.php
+msgid "Enabled"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Disabled"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Edit"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Delete this pickup location?"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Delete"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Edit Pickup Location"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Add New Pickup Location"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Location name"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Latitude (Premium map)"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Longitude (Premium map)"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Business hours"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Mon-Fri 09:00-18:00"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Sort order"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Update Location"
+msgstr ""
+
+#: admin/views/settings-pickup.php
+msgid "Add Location"
+msgstr ""
+
+#: includes/class-zoneship-ajax.php
+msgid "Too many requests, please try again in a moment."
+msgstr ""
+
+#: includes/class-zoneship-ajax.php
+msgid "Your cart is empty or does not need shipping."
+msgstr ""
+
+#: includes/class-zoneship-ajax.php
+msgid "Invalid coordinates."
+msgstr ""
+
+#: includes/class-zoneship-ajax.php
+msgid "Your order is over %s, so delivery is free!"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+#: public/checkout/checkout-distance-widget.php
+msgid "Sorry, this location is outside our delivery area."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Sorry, this address is outside our delivery area — it is {distance} away, the maximum allowed distance is {limit}."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "The order cannot be placed because the chosen address is outside our delivery area. Move the pin inside the area or choose another delivery method."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Note: the chosen address is outside the main delivery area — delivery to this address is priced at the out-of-area rate."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "(real road distance)"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "(estimate, straight line)"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Locating…"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Could not access your location, please pick it on the map."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Your browser does not support geolocation, please pick your location on the map."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Total distance"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "The map is unavailable, please enter your address as text."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "The distance could not be calculated, please try again."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+#: public/checkout/checkout-method-selector.php
+msgid "Delivery"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Choose a pickup location"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Get directions"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+#: includes/class-zoneship-settings.php
+msgid "Store"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Your address"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+#: includes/class-zoneship-settings.php
+msgid "km"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+#: includes/class-zoneship-settings.php
+msgid "mi"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Please choose your delivery address on the map."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Please choose a region."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "The chosen region is not valid, please choose one from the list."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Please choose a pickup location."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "The pin on the map does not match the address you entered. Please move the pin to your address or correct the address text."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "ZoneShip Pickup Location:"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Pickup Location"
+msgstr ""
+
+#: includes/class-zoneship-license.php
+#: includes/class-zoneship-settings.php
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-zoneship-order-meta.php
+msgid "Delivery details (ZoneShip)"
+msgstr ""
+
+#: includes/class-zoneship-order-meta.php
+msgid "Method:"
+msgstr ""
+
+#: includes/class-zoneship-order-meta.php
+#: includes/class-zoneship-shipping-method.php
+msgid "Distance-based delivery"
+msgstr ""
+
+#: includes/class-zoneship-order-meta.php
+msgid "Coordinates:"
+msgstr ""
+
+#: includes/class-zoneship-order-meta.php
+msgid "Distance:"
+msgstr ""
+
+#: includes/class-zoneship-order-meta.php
+msgid "Estimated time:"
+msgstr ""
+
+#: includes/class-zoneship-order-meta.php
+msgid "min"
+msgstr ""
+
+#: includes/class-zoneship-order-meta.php
+msgid "Pin vs. typed address:"
+msgstr ""
+
+#: includes/class-zoneship-order-meta.php
+#: includes/class-zoneship-shipping-method.php
+#: public/checkout/checkout-method-selector.php
+msgid "Regional"
+msgstr ""
+
+#: includes/class-zoneship-order-meta.php
+msgid "Region:"
+msgstr ""
+
+#: includes/class-zoneship-order-meta.php
+msgid "Postcode:"
+msgstr ""
+
+#: includes/class-zoneship-order-meta.php
+msgid "Address details:"
+msgstr ""
+
+#: includes/class-zoneship-privacy.php
+msgid "ZoneShip delivery coordinates"
+msgstr ""
+
+#: includes/class-zoneship-privacy.php
+msgid "ZoneShip delivery region"
+msgstr ""
+
+#: includes/class-zoneship-privacy.php
+msgid "ZoneShip delivery postcode"
+msgstr ""
+
+#: includes/class-zoneship-privacy.php
+msgid "ZoneShip delivery address details"
+msgstr ""
+
+#: includes/class-zoneship-privacy.php
+msgid "ZoneShip pickup location"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "ZoneShip"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "ZoneShip Pickup"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Enter and save a Google Maps API key first to display the map."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "+ Add point (at map centre)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "+ Add point (Premium required)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Clear boundary"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Points placed: {count} (at least 3 needed). Click the map or use the button to add points."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "The polygon boundary is a Premium feature."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Min distance"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Max distance"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Base cost"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Price per unit"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Break"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "+ Add row"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Remove"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Type into the address field (autocomplete) or drag marker A on the map to pinpoint the store. Depending on the boundary type below, a radius circle or the (Premium) polygon drawing tool becomes active."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Rules are checked top to bottom; the formula of the last matching range applies (or the first one flagged \"Break\")."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "(Premium required to select and save the \"Tiered table\" pricing mode.)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Test road distance (Routes API)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Sends a real Routes API request from the store coordinates to a nearby test point and shows Google's answer. Save the settings first. (Premium required.)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Checking…"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Error"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "The request failed."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "The security token is invalid, reload the page and try again."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "The road distance test requires Premium."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "No API key has been entered."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Network error: %s"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Works! Test distance: %s."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Pickup Locations"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Store (origin) address"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Store address"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Type with Places Autocomplete; the coordinates are filled in automatically when an address is selected."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Store latitude"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Store longitude"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Google Maps API key (browser)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Loads the checkout/admin map. Enable Maps JavaScript API, Places API (New), Routes API and Geocoding API for it. Restrict this key to your domain by HTTP referrer in the Google Cloud console — it is visible to every visitor of the checkout page. ZoneShip never ships with a bundled key."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Server-side API key (optional, Premium)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Used only for server-side requests (Routes API, Geocoding API). If empty, the browser key above is used. If that key is restricted by HTTP referrer, server requests will be rejected — enter a separate, IP-restricted key here in that case."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Distance unit"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Every distance and per-distance price below (radius, prices per unit, tier ranges, caps) is entered in this unit."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Unit"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Kilometres"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Miles"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Delivery area boundary"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Boundary type"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Radius (circle)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Polygon (free-form boundary) — Premium"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Radius measurement"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Straight line: fast, ignores real road distance. Real road distance (Premium): checks the actual driving distance (Google Routes API) for every address."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Straight line (haversine) — fast"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Real road distance (Routes API) — Premium"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Delivery radius (%s)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Polygon coordinates (JSON, Premium)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Filled in automatically by the drawing tool on the admin map."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Delivery outside the boundary"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "With \"Accept at a different rate\", addresses outside the area are not blocked — they are delivered at the separate prices below."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Block (no delivery outside the area)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Accept at a different rate"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Out-of-area base cost"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Out-of-area price per %s"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Out-of-area maximum charge"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Empty = no limit."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Max. pin-to-address gap (%s, Premium)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Anti-tampering check: the address the customer types is geocoded server-side (Google Geocoding API, billed) and the order is refused when the map pin is further away from it than this. Empty = disabled. The measured gap is always recorded on the order when enabled."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Distance-based pricing algorithm"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Pricing mode"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Simple formula"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Tiered table — Premium"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Price per %s"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Tiered rules (JSON, Premium)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Filled in by the table builder below (min_km, max_km, base_cost, price_per_km, break — the *_km keys hold the configured unit)."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Minimum charge"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Maximum charge"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Free shipping threshold"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "When the cart subtotal (after coupon discounts, before tax) reaches this amount, the distance-based method costs 0. Empty = disabled."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Rounding (decimal places)"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "\"Regional\" settings"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "A separate flat-rate delivery method for regions outside the boundary."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Regional flat price"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Region list"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "One region/district name per line. Do not include places inside the main delivery boundary. The Regional method is only offered when this list is not empty."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Data"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Remove data on uninstall"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Permanently delete all ZoneShip pickup locations and settings when the plugin is deleted."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "A pickup location needs a name."
+msgstr ""
+
+#: includes/class-zoneship-shipping-method.php
+msgid "ZoneShip — Distance-based delivery"
+msgstr ""
+
+#: includes/class-zoneship-shipping-method.php
+msgid "Delivery priced by the distance from the store to the customer's address. The boundary and pricing algorithm are configured under WooCommerce → Settings → Shipping → ZoneShip."
+msgstr ""
+
+#: includes/class-zoneship-shipping-method.php
+msgid "Method title"
+msgstr ""
+
+#: includes/class-zoneship-shipping-method.php
+msgid "Shown at checkout. Boundary/pricing settings live under WooCommerce → Settings → Shipping → ZoneShip."
+msgstr ""
+
+#: includes/class-zoneship-shipping-method.php
+msgid "ZoneShip — Regional (flat rate)"
+msgstr ""
+
+#: includes/class-zoneship-shipping-method.php
+msgid "Flat-rate delivery to the regions outside the main delivery boundary."
+msgstr ""
+
+#: includes/class-zoneship-shipping-method.php
+msgid "The price and region list live under WooCommerce → Settings → Shipping → ZoneShip."
+msgstr ""
+
+#: includes/class-zoneship-shipping-method.php
+msgid "ZoneShip — Store pickup"
+msgstr ""
+
+#: includes/class-zoneship-shipping-method.php
+msgid "The customer collects the order from a pickup location configured under WooCommerce → Settings → Shipping → ZoneShip Pickup."
+msgstr ""
+
+#: includes/class-zoneship-shipping-method.php
+#: public/checkout/checkout-method-selector.php
+msgid "Store pickup"
+msgstr ""
+
+#: includes/class-zoneship-shipping-method.php
+msgid "Pickup fee"
+msgstr ""
+
+#: includes/class-zoneship-shipping-method.php
+msgid "Optional handling fee for self-pickup. Leave 0 for free pickup."
+msgstr ""
+
+#: public/checkout/checkout-distance-widget.php
+msgid "Use my location"
+msgstr ""
+
+#: public/checkout/checkout-distance-widget.php
+msgid "Click the map where you want the delivery — a pin is placed there (drag it to fine-tune). Alternatively, type into the address field above or press \"Use my location\"."
+msgstr ""
+
+#: public/checkout/checkout-distance-widget.php
+msgid "Note: the delivery boundary is checked by real road distance — the circle on the map is only an approximation."
+msgstr ""
+
+#: public/checkout/checkout-method-selector.php
+msgid "Store pickup (unavailable)"
+msgstr ""
+
+#: public/checkout/checkout-method-selector.php
+msgid "Delivery method"
+msgstr ""
+
+#: public/checkout/checkout-pickup-widget.php
+msgid "No pickup locations are configured at the moment."
+msgstr ""
+
+#: public/checkout/checkout-pickup-widget.php
+msgid "Pickup location"
+msgstr ""
+
+#: public/checkout/checkout-pickup-widget.php
+msgid "— Choose a location —"
+msgstr ""
+
+#: public/checkout/checkout-regional-fields.php
+msgid "Region"
+msgstr ""
+
+#: public/checkout/checkout-regional-fields.php
+msgid "— Choose a region —"
+msgstr ""
+
+#: public/checkout/checkout-regional-fields.php
+msgid "Postcode"
+msgstr ""
+
+#: public/checkout/checkout-regional-fields.php
+msgid "Address details"
+msgstr ""
+
+#: zoneship.php
+msgid "ZoneShip requires WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Google Map ID"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Google requires a Map ID for the map markers. Create one (free) in the Google Cloud console under Google Maps Platform → Map Management, type JavaScript. If empty, Google's DEMO_MAP_ID is used, which is meant for testing only."
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+#: includes/class-zoneship-settings.php
+msgid "Powered by Google"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Google found no drivable route between the store and the test point."
+msgstr ""
+
+#. translators: %s: error status and message returned by Google
+#: includes/class-zoneship-settings.php
+msgid "Google error: %s"
+msgstr ""
+
+#: includes/class-zoneship-checkout.php
+msgid "Search for your delivery address"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Payment methods hidden for Regional"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "These payment methods are not offered when the customer chooses Regional delivery — e.g. Cash on Delivery when a third-party carrier delivers and cannot collect cash. Leave empty to keep every payment method available."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "WooCommerce Local Pickup is currently enabled."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "WooCommerce Local Pickup is currently disabled."
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Pickup option on checkout"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Automatic — hide ZoneShip pickup when WooCommerce Local Pickup is enabled"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Always show ZoneShip pickup"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Never show ZoneShip pickup"
+msgstr ""
+
+#: includes/class-zoneship-settings.php
+msgid "Prevents the pickup option from appearing twice. WooCommerce Local Pickup only works on the Checkout block, so on the classic checkout the ZoneShip pickup is always shown in Automatic mode."
+msgstr ""
+
+#: includes/class-zoneship-core.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-zoneship-core.php
+msgid "Upgrade to Premium"
+msgstr ""
+
+#: premium/license.php
+msgid "ZoneShip License"
+msgstr ""
+
+#: premium/license.php
+msgid "ZoneShip Premium is active on this site. Manage or deactivate the license under Account."
+msgstr ""
+
+#: premium/license.php
+msgid "Open ZoneShip settings"
+msgstr ""
+
+#: premium/license.php
+msgid "Activate license"
+msgstr ""
+
+#: premium/license.php
+msgid "ZoneShip Premium is not activated on this site yet. Enter your license key to unlock the Premium features."
+msgstr ""
+
+#: premium/class-zoneship-premium.php
+msgid "Too many address checks from your connection. Please wait a few minutes and try again."
+msgstr ""
+
+#: zoneship.php
+msgid "Two copies of ZoneShip are active (for example ZoneShip and ZoneShip Premium). Only one of them is running — deactivate and delete the other one."
+msgstr ""
+
+msgid "Polygon delivery areas, tiered pricing tables and real road distance are available in ZoneShip Premium, a separate plugin."
+msgstr ""

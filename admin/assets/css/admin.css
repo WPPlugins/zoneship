@@ -1,0 +1,112 @@
+/**
+ * ZoneShip — admin styles (WooCommerce → Settings → Shipping → ZoneShip).
+ *
+ * Table of contents
+ * 1. Panels & forms
+ * 2. Store map & boundary editor
+ * 3. Tiered pricing table
+ * 4. Road distance test
+ * 5. Premium note (Free build)
+ */
+
+/* ==========================================================================
+   1. Panels & forms
+   ========================================================================== */
+
+.zoneship-admin-panel {
+	max-width: 900px;
+}
+
+.zoneship-table {
+	margin-bottom: 24px;
+}
+
+.zoneship-form .form-table th {
+	width: 220px;
+}
+
+/* Beats WooCommerce's own form-table textarea height. */
+.woocommerce table.form-table textarea.zoneship-region-list {
+	height: 150px;
+}
+
+/* End 1. Panels & forms */
+
+/* ==========================================================================
+   2. Store map & boundary editor
+   ========================================================================== */
+
+.zoneship-admin-map {
+	width: 100%;
+	max-width: 800px;
+	height: 420px;
+	border: 1px solid #ccd0d4;
+}
+
+.zoneship-map-canvas--fallback {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	color: #6b7280;
+	padding: 24px;
+}
+
+.zoneship-polygon-tools {
+	margin-top: 8px;
+}
+
+/* End 2. Store map & boundary editor */
+
+/* ==========================================================================
+   3. Tiered pricing table
+   ========================================================================== */
+
+.zoneship-tiered-table {
+	margin-bottom: 10px;
+	max-width: 800px;
+}
+
+.zoneship-tiered-table input[type="number"] {
+	width: 100%;
+}
+
+.zoneship-tier-break-cell {
+	text-align: center;
+}
+
+/* End 3. Tiered pricing table */
+
+/* ==========================================================================
+   4. Road distance test
+   ========================================================================== */
+
+.zoneship-test-result {
+	margin-left: 10px;
+	font-weight: 600;
+}
+
+.zoneship-test-result.is-success {
+	color: #1d7a3a;
+}
+
+.zoneship-test-result.is-error {
+	color: #a11d10;
+}
+
+/* End 4. Road distance test */
+
+/* ==========================================================================
+   5. Premium note (Free build)
+   ========================================================================== */
+
+.zoneship-premium-notice .forminp {
+	padding-left: 0;
+}
+
+.wp-core-ui .button.zoneship-upgrade-button {
+	margin-left: 8px;
+	vertical-align: middle;
+}
+
+/* End 5. Premium note (Free build) */

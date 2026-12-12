@@ -1,0 +1,66 @@
+/**
+ * ZoneShip — shared Google Maps UI (checkout + admin).
+ *
+ * Table of contents
+ * 1. Address autocomplete dropdown
+ */
+
+/* ==========================================================================
+   1. Address autocomplete dropdown
+   ========================================================================== */
+
+/* Sits above typical theme modal/sidebar z-index layers. */
+.zoneship-ac-list {
+	position: absolute;
+	z-index: 100000;
+	margin: 2px 0 0;
+	padding: 4px 0;
+	list-style: none;
+	background: #fff;
+	border: 1px solid #dcdfe4;
+	border-radius: 6px;
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+	max-height: 320px;
+	overflow-y: auto;
+	box-sizing: border-box;
+	font-size: 14px;
+	line-height: 1.35;
+	color: #1d2327;
+}
+
+.zoneship-ac-list[hidden] {
+	display: none;
+}
+
+.zoneship-ac-item {
+	margin: 0;
+	padding: 8px 12px;
+	cursor: pointer;
+}
+
+.zoneship-ac-item.is-active,
+.zoneship-ac-item:hover {
+	background: #eef4fd;
+}
+
+.zoneship-ac-item__main {
+	display: block;
+	font-weight: 600;
+}
+
+.zoneship-ac-item__sub {
+	display: block;
+	font-size: 12px;
+	color: #646970;
+}
+
+.zoneship-ac-attribution {
+	margin: 4px 0 0;
+	padding: 4px 12px 2px;
+	border-top: 1px solid #f0f0f1;
+	font-size: 11px;
+	color: #646970;
+	text-align: right;
+}
+
+/* End 1. Address autocomplete dropdown */

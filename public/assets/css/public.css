@@ -1,0 +1,338 @@
+/**
+ * ZoneShip — checkout styles.
+ *
+ * Table of contents
+ * 1. Variables
+ * 2. Method selector cards
+ * 3. Distance map widget
+ * 4. Regional fields
+ * 5. Pickup widget
+ * 6. Place order lock
+ * 7. Blocks checkout
+ * 8. Responsive
+ */
+
+/* ==========================================================================
+   1. Variables
+   ========================================================================== */
+
+:root {
+	--zoneship-accent: #2c7be5;
+	--zoneship-accent-dark: #1b5fc0;
+	--zoneship-success-bg: #eaf7ee;
+	--zoneship-success-border: #a9dcb6;
+	--zoneship-danger-bg: #fdecea;
+	--zoneship-danger-border: #f3b4ae;
+	--zoneship-danger-text: #a11d10;
+	--zoneship-border: #dcdfe4;
+	--zoneship-radius: 6px;
+}
+
+/* End 1. Variables */
+
+/* ==========================================================================
+   2. Method selector cards
+   ========================================================================== */
+
+/* Hide the native WC shipping-method radio list — the cards below drive it. */
+.zoneship-native-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+
+.zoneship-method-selector {
+	margin: 24px 0;
+}
+
+.zoneship-method-selector__title {
+	margin-bottom: 12px;
+}
+
+.zoneship-method-cards {
+	display: flex;
+	gap: 16px;
+	flex-wrap: wrap;
+}
+
+.zoneship-method-card {
+	flex: 1 1 220px;
+	min-width: 200px;
+	border: 2px solid var(--zoneship-border);
+	border-radius: var(--zoneship-radius);
+	padding: 16px;
+	cursor: pointer;
+	background: #fff;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.zoneship-method-card:hover {
+	border-color: var(--zoneship-accent);
+}
+
+.zoneship-method-card--active {
+	border-color: var(--zoneship-accent);
+	box-shadow: 0 0 0 1px var(--zoneship-accent);
+}
+
+.zoneship-method-card--unavailable {
+	opacity: 0.45;
+}
+
+.zoneship-method-card__header {
+	font-weight: 600;
+	margin-bottom: 8px;
+}
+
+.zoneship-method-card__price {
+	font-size: 1.1em;
+	color: var(--zoneship-accent-dark);
+}
+
+.zoneship-method-panel {
+	margin-top: 20px;
+	padding-top: 16px;
+	border-top: 1px solid var(--zoneship-border);
+}
+
+/* End 2. Method selector cards */
+
+/* ==========================================================================
+   3. Distance map widget
+   ========================================================================== */
+
+.zoneship-locate-btn {
+	margin-bottom: 12px;
+}
+
+.zoneship-map-canvas {
+	width: 100%;
+	height: 380px;
+	border-radius: var(--zoneship-radius);
+	border: 1px solid var(--zoneship-border);
+	background: #f4f5f6;
+}
+
+.zoneship-map-widget__hint {
+	margin: 0 0 8px;
+	font-size: 0.9em;
+	color: #6b7280;
+}
+
+.zoneship-map-canvas--fallback {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	color: #6b7280;
+	padding: 24px;
+	font-size: 0.95em;
+}
+
+.zoneship-distance-info {
+	margin-top: 12px;
+	padding: 10px 14px;
+	background: var(--zoneship-success-bg);
+	border: 1px solid var(--zoneship-success-border);
+	border-radius: var(--zoneship-radius);
+	display: flex;
+	gap: 20px;
+	flex-wrap: wrap;
+	font-size: 0.95em;
+}
+
+.zoneship-distance-info__source {
+	flex-basis: 100%;
+	font-size: 0.85em;
+	color: #6b7280;
+}
+
+.zoneship-distance-info__free {
+	flex-basis: 100%;
+	font-weight: 600;
+	color: #1d7a3a;
+}
+
+.zoneship-area-warning {
+	margin-top: 12px;
+	padding: 10px 14px;
+	background: var(--zoneship-danger-bg);
+	border: 1px solid var(--zoneship-danger-border);
+	color: var(--zoneship-danger-text);
+	border-radius: var(--zoneship-radius);
+	font-weight: 600;
+}
+
+/* Widget messages start hidden; checkout-map.js toggles this class. */
+.zoneship-map-widget .zoneship-hidden {
+	display: none;
+}
+
+/* End 3. Distance map widget */
+
+/* ==========================================================================
+   4. Regional fields
+   ========================================================================== */
+
+.zoneship-regional-fields .form-row {
+	margin-bottom: 14px;
+}
+
+/* End 4. Regional fields */
+
+/* ==========================================================================
+   5. Pickup widget
+   ========================================================================== */
+
+.zoneship-pickup-address,
+.zoneship-pickup-hours {
+	margin: 0 0 8px;
+}
+
+.zoneship-pickup-widget__map-preview {
+	display: block;
+	margin: 12px 0;
+	border-radius: var(--zoneship-radius);
+	overflow: hidden;
+	border: 1px solid var(--zoneship-border);
+	height: 220px;
+}
+
+.zoneship-pickup-nav-buttons {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+	margin-top: 12px;
+}
+
+.zoneship-nav-btn {
+	flex: 1 1 auto;
+	text-align: center;
+}
+
+.zoneship-nav-btn--google {
+	background: #4285f4;
+	color: #fff;
+}
+
+.zoneship-nav-btn--waze {
+	background: #33ccff;
+	color: #063;
+}
+
+.zoneship-nav-btn--yandex {
+	background: #fc3f1d;
+	color: #fff;
+}
+
+.zoneship-pickup-widget__other-app {
+	display: inline-block;
+	margin-top: 10px;
+	font-size: 0.9em;
+}
+
+.zoneship-order-pickup {
+	margin-top: 24px;
+}
+
+/* End 5. Pickup widget */
+
+/* ==========================================================================
+   6. Place order lock
+   ========================================================================== */
+
+/* Place order locked while the chosen pin is outside the delivery zone. */
+#place_order.zoneship-order-locked {
+	opacity: 0.5;
+	cursor: not-allowed;
+	pointer-events: none;
+}
+
+#zoneship-place-order-note {
+	margin-top: 10px;
+}
+
+/* End 6. Place order lock */
+
+/* ==========================================================================
+   7. Blocks checkout
+   ========================================================================== */
+
+/*
+ * The ZoneShip cards replace WooCommerce's own radios for ZoneShip rates
+ * (same as the classic card skin); other plugins' rates stay listed.
+ */
+.wc-block-components-shipping-rates-control .wc-block-components-radio-control__option:has(> input[value^="zoneship_"]) {
+	display: none;
+}
+
+/* checkout-blocks.js: inactive panels stay mounted but hidden. */
+.zoneship-method-selector--blocks .zoneship-method-panel.zoneship-hidden {
+	display: none;
+}
+
+.zoneship-method-selector--blocks {
+	margin: 16px 0;
+}
+
+.zoneship-blocks-field {
+	margin: 0 0 12px;
+}
+
+.zoneship-blocks-field label {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+}
+
+.zoneship-blocks-input {
+	box-sizing: border-box;
+	width: 100%;
+	padding: 8px 10px;
+	border: 1px solid #949494;
+	border-radius: var(--zoneship-radius);
+	font: inherit;
+}
+
+/* End 7. Blocks checkout */
+
+/* ==========================================================================
+   8. Responsive
+   ========================================================================== */
+
+@media (max-width: 782px) {
+	.zoneship-method-cards {
+		flex-wrap: nowrap;
+		gap: 8px;
+	}
+
+	.zoneship-method-card {
+		flex: 1 1 0;
+		min-width: 0;
+		padding: 10px 8px;
+		text-align: center;
+	}
+
+	.zoneship-method-card__header {
+		font-size: 0.78em;
+		margin-bottom: 4px;
+		word-break: break-word;
+	}
+
+	.zoneship-method-card__price {
+		font-size: 0.9em;
+	}
+
+	.zoneship-map-canvas {
+		height: 260px;
+	}
+
+	.zoneship-pickup-nav-buttons {
+		flex-direction: column;
+	}
+}
+
+/* End 8. Responsive */
